@@ -1,10 +1,7 @@
 ---
 layout: post
-title: "Hello, World."
+title: "System of Linear Equations and Matrice"
 date: 2026-12-15
 ---
 
-This is my first post.
-
-A little space for thoughts, ideas, mathematics,
-and everything in between.
+A straight line in the $xy% plane can be defined algebraicly by the equation $$a_1x + a_2y = b$$
