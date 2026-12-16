@@ -28,7 +28,7 @@ sass:
 
 # Author settings
 author:
-  name     : "John Doe"
+  name     : "Ahmad Bilal Abdi"
 
 plugins:
   - jekyll-sitemap
