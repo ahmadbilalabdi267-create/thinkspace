@@ -19,4 +19,22 @@ $$
 
 where $a_1, a_2,\cdots, a_n$ and $b$ are real constants.
 
-A solution to the linear equation $a_1x_1 + a_2x_2 + \ldots + a_nx_n = b$ is a sequence of n numbers $s_1, s_2,\cdots, s_n$ such that the equation is satisfied when these values are substituted for the variables—that is, when $x_1 = s_1, x_2 = s_2,\cdots, x_n = s_n.$ The set of all solutions to the equation is called the solution set.
+A solution to the linear equation $a_1x_1 + a_2x_2 + \ldots + a_nx_n = b$ is a sequence of $n$ numbers $s_1, s_2,\cdots, s_n$ such that the equation is satisfied when these values are substituted for the variables—that is, when $x_1 = s_1, x_2 = s_2,\cdots, x_n = s_n.$ The set of all solutions to the equation is called the solution set.
+
+A finite set of linear equations in the variables $x_1, x_2,\cdots, x_n$ is called a system of linear equations or a linear system.
+
+Note that not all system of linear equations have a solutions. For instance,
+
+$$
+x + y = 4 ... (1)
+2x + 2y = 6 ...(2)
+$$
+
+If (2) x $\frac{1}{2}$, then it is clear that there is no real solution since 
+
+$$
+x + y = 4
+x + y = 6
+$$
+
+contradicts each other.
