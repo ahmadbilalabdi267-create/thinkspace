@@ -26,15 +26,18 @@ A finite set of linear equations in the variables $x_1, x_2,\cdots, x_n$ is call
 Note that not all system of linear equations have a solutions. For instance,
 
 $$
-x + y = 4 \quad (1) \\
-2x + 2y = 6 \quad (2)
+\begin{aligned}
+x + y &= 4 && (1) \\
+2x + 2y &= 6 && (2)
+\end{aligned}
 $$
 
 If (2) x $\frac{1}{2}$, then it is clear that there is no real solution since 
 
 $$
-x + y = 4 \\
-x + y = 6
+\begin{aligned}
+x + y &= 4 && \\
+x + y &= 6 &&
 $$
 
 contradicts each other.
