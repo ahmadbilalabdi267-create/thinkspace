@@ -38,6 +38,7 @@ $$
 \begin{aligned}
 x + y &= 4 && \\
 x + y &= 6 &&
+\end{aligned}
 $$
 
 contradicts each other.
