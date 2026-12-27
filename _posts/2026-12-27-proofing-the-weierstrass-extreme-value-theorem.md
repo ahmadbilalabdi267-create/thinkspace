@@ -56,26 +56,27 @@ Taking $k > K$ yields a contradiction with (2). Hence, $f$ must be bounded on $I
 
 Now that the lemma has been proven, we now can proof the Weierstrass Extreme Value Theorem.
 
-> **Theorem (Extreme Value Theorem).** Let $I=[a,b]\subseteq\mathbb{R}$ be a closed and bounded interval, and suppose $f:I\to\mathbb{R}$ is continuous on $I$. Then there exist $x_{*}, x^{*} \in I$ such that
->
-> $$
-> f(x_{*})=\inf_{x\in I}f(x)
-> \qquad \text{and} \qquad
-> f(x^{*})=\sup_{x\in I}f(x).
-> $$
 
-**Proof.** By the Boundedness Lemma, $f$ is bounded on $I = [a,b]$. Hence, the image set
+**Theorem (Extreme Value Theorem).** Let $I=[a,b]\subseteq\mathbb{R}$ be a closed and bounded interval, and suppose $f:I\to\mathbb{R}$ is continuous on $I$. Then there exist $x_{*},x^{*}\in I$ such that
 
 $$
-E = \{f(x):x\in[a,b]\}
+f(x_{*})=\inf_{x\in I}f(x)
+\qquad \text{and} \qquad
+f(x^{*})=\sup_{x\in I}f(x).
+$$
+
+**Proof.** By the Boundedness Lemma, $f$ is bounded on $I=[a,b]$. Hence, the image set
+
+$$
+E=\{f(x):x\in[a,b]\}
 $$
 
 is a nonempty, bounded subset of $\mathbb{R}$. By the completeness axiom of $\mathbb{R}$, both
 
 $$
-M = \sup E
+M=\sup E
 \qquad \text{and} \qquad
-m = \inf E
+m=\inf E
 $$
 
 exist in $\mathbb{R}$.
@@ -84,6 +85,7 @@ exist in $\mathbb{R}$.
 
 $$
 M-\frac{1}{n}<f(x_n)\leq M.
+\tag{1}
 $$
 
 Since $M-\frac{1}{n}\to M$ and the constant sequence $(M)$ converges to $M$, the squeeze theorem yields
@@ -92,33 +94,40 @@ $$
 f(x_n)\to M \quad \text{as } n\to\infty.
 $$
 
-Because $(x_n)$ lies in $[a,b]$, it is bounded. By the Bolzano-Weierstrass theorem, there exists a subsequence $(x_{n_k})$ converging to some $x^*\in\mathbb{R}$.
-
-Since
+Because $(x_n)$ lies in $[a,b]$, it is bounded. By the Bolzano-Weierstrass theorem, there exists a convergent subsequence $(x_{n_k})$ and some $x^{*}\in\mathbb{R}$ such that
 
 $$
-a\leq x_{n_k}\leq b
-\qquad \text{for all } k,
+x_{n_k}\to x^{*}
+\quad \text{as } k\to\infty.
 $$
 
-preserving non-strict inequalities gives $a\leq x^*\leq b$, so $x^*\in I$.
-
-By continuity of $f$ at $x^*$, we have
+Since $a\leq x_{n_k}\leq b$ for all $k$, passing to the limit gives
 
 $$
-f(x_{n_k})\to f(x^*) \quad \text{as } k\to\infty.
+a\leq x^{*}\leq b,
+$$
+
+so $x^{*}\in I$.
+
+By continuity of $f$ at $x^{*}$, we have
+
+$$
+f(x_{n_k})\to f(x^{*})
+\quad \text{as } k\to\infty.
 $$
 
 Because $(f(x_{n_k}))$ is a subsequence of $(f(x_n))$, it also converges to $M$. By uniqueness of limits,
 
 $$
-f(x^*)=M.
+f(x^{*})=M.
+\tag{2}
 $$
 
 **Attaining the minimum:** For each $n\in\mathbb{N}$, the number $m+\frac{1}{n}$ is strictly greater than $\inf E$, so it is not a lower bound for $E$. Thus, there exists $y_n\in[a,b]$ such that
 
 $$
 m\leq f(y_n)<m+\frac{1}{n}.
+\tag{3}
 $$
 
 By the squeeze theorem,
@@ -127,10 +136,21 @@ $$
 f(y_n)\to m.
 $$
 
-Applying Bolzano-Weierstrass to $(y_n)$ yields a subsequence $(y_{n_k})$ converging to some $x_*\in[a,b]$. By continuity of $f$ at $x_*$, we obtain
+Applying Bolzano-Weierstrass to $(y_n)$ yields a convergent subsequence $(y_{n_k})$ and some $x_{*}\in[a,b]$ such that
 
 $$
-f(x_*)=\lim_{k\to\infty}f(y_{n_k})=m.
+y_{n_k}\to x_{*}.
+$$
+
+By continuity of $f$ at $x_{*}$, we obtain
+
+$$
+f(x_{*})
+=
+\lim_{k\to\infty}f(y_{n_k})
+=
+m.
+\tag{4}
 $$
 
 Therefore, $f$ attains both its infimum and supremum on $I$. $\square$
