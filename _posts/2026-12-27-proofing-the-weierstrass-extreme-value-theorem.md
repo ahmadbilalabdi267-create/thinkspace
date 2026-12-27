@@ -57,14 +57,14 @@ Taking $k > K$ yields a contradiction with (2). Hence, $f$ must be bounded on $I
 Now that the lemma has been proven, we now can proof the Weierstrass Extreme Value Theorem.
 
 
-> **Theorem (Extreme Value Theorem).** Let $I=[a,b]\subseteq\mathbb{R}$ be a closed and bounded interval, and suppose $f:I\to\mathbb{R}$ is continuous on $I$. Then there exist $x_{*},x^{*}\in I$ such that
+
+> **Theorem (Extreme Value Theorem).** Let \(I=[a,b]\subseteq\mathbb{R}\) be a closed and bounded interval, and suppose \(f:I\to\mathbb{R}\) is continuous on \(I\). Then there exist \(x_{*},x^{*}\in I\) such that
 >
 > $$
 > f(x_{*})=\inf_{x\in I}f(x)
 > \qquad \text{and} \qquad
 > f(x^{*})=\sup_{x\in I}f(x).
 > $$
-
 
 **Proof.** By the Boundedness Lemma, $f$ is bounded on $I=[a,b]$. Hence, the image set
 
