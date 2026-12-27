@@ -25,12 +25,33 @@ $$
 |f(x_n)| > n. \tag{1}
 $$
 
-Since $a \leq x_n \leq b$ for all $n$, the sequence $(x_n)$ is bounded in $\mathbb{R}$. By the Bolzano-Weierstrass theorem, there exist a strictly increasing subsequence $x_{n_k}$ and $x_0 \in \mathbb {R}$ such that $x_{n_k} \to x_0$ as $k \to \infty$. 
 
-Because $a \leq x_{n_k} \leq b$ for all $k$, passing the limit gives $a \leq x_0 \leq b$, so $x_0 \in I$. By continuity of  $f$ at $x_0$, we have $f(x_{n_k} \to f(x_0)$. Every convergent sequence $\mathbb{R}$ is bounded, so there exists $K > 0$ such that 
+Since $a \leq x_n \leq b$ for all $n$, the sequence $(x_n)$ is bounded in $\mathbb{R}$. By the Bolzano-Weierstrass theorem, there exists a convergent subsequence $(x_{n_k})$ and $x_0 \in \mathbb{R}$ such that
 
 $$
-|f(x_{n_k}| \leq K \text{for all} k \in \mathbb{N}. \tag{2}
+x_{n_k} \to x_0 \quad \text{as } k \to \infty.
 $$
 
-On the other hand, an easy induction gives $n_k \geq k$ for all $k \in \mathbb{N}$, so by (1), $|f(x_{n_k}| > n_k \geq k$. By the archimedean property, we may choose $k \in \mathbb{N}$ with $k \geq K$, yielding $|f(x_{n_k}| > K$, which contradicts (2). Therefore, $f$ is bounded on $I$. $\blacksquare$
+Because $a \leq x_{n_k} \leq b$ for all $k$, passing to the limit gives $a \leq x_0 \leq b$, so $x_0 \in I$. By continuity of $f$ at $x_0$, we have
+
+$$
+f(x_{n_k}) \to f(x_0).
+$$
+
+Since every convergent sequence in $\mathbb{R}$ is bounded, there exists $K > 0$ such that
+
+$$
+|f(x_{n_k})| \leq K
+\quad \text{for all } k \in \mathbb{N}. \tag{2}
+$$
+
+On the other hand, an easy induction gives $n_k \geq k$ for all $k \in \mathbb{N}$. Therefore, by (1),
+
+$$
+|f(x_{n_k})| > n_k \geq k
+\quad \text{for all } k \in \mathbb{N}. \tag{3}
+$$
+
+Taking $k > K$ yields a contradiction with (2). Hence, $f$ must be bounded on $I$.
+
+\hfill $\square$
