@@ -24,3 +24,5 @@ In particular, for each $n \in \mathbb{N}$, setting $M=n$ yields a point $x_n \i
 $$
 |f(x_n)| > n. \tag{1}
 $$
+
+Since $a \leq x_n \leq b$ for all $n$, the sequence $(x_n)$ is bounded in $\mathbb{R}$. By the Bolzano-Weierstrass theorem, there exist a strictly increasing subsequence $x_{n_k}$ and $x_0 \in \mathbb {R}$ such that $x_{n_k} \to x_0$ as $k \to infty$. 
