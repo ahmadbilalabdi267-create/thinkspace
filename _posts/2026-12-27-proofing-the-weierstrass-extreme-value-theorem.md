@@ -63,6 +63,7 @@ Now that the lemma has been proven, we now can proof the Weierstrass Extreme Val
 > \qquad \text{and} \qquad
 > f(x^{*})=\sup_{x\in I}f(x).
 > $$
+
 **Proof.** By the Boundedness Lemma, $f$ is bounded on $I = [a,b]$. Hence, the image set
 
 $$
