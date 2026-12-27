@@ -52,6 +52,9 @@ $$
 \quad \text{for all } k \in \mathbb{N}. \tag{3}
 $$
 
-Taking $k > K$ yields a contradiction with (2). Hence, $f$ must be bounded on $I$.
+Taking $k > K$ yields a contradiction with (2). Hence, $f$ must be bounded on $I$. $\blacksquare$
 
-\hfill $\square$
+Now that the lemma has been proven, we now can proof the Weierstrass Extreme Value Theorem.
+
+> **Theorem:** Suppose $f : I \to \mathbb{R}$ is a continuous function on a closed and bounded interval $I := [a,b]$.
+> Then, $f$ admits a minimmum and maximum on $I$; in particular, the value $M = sup{f(x) : x \in I}$ and $m = inf{f(x) : x \in I}$ is attained.
