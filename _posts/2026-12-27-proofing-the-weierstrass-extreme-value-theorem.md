@@ -59,7 +59,7 @@ Now that the lemma has been proven, we now can proof the Weierstrass Extreme Val
 
 
 
-> **Theorem (Extreme Value Theorem).** Let \(I=[a,b]\subseteq\mathbb{R}\) be a closed and bounded interval, and suppose \(f:I\to\mathbb{R}\) is continuous on \(I\). Then there exist <i>x</i><sup>*</sup> and <i>x</i><sub>*</sub> in \(I\) such that
+> **Theorem (Extreme Value Theorem).** Let $I=[a,b]\subseteq\mathbb{R}$ be a closed and bounded interval, and suppose $f:I\to\mathbb{R}$ is continuous on $I$. Then there exist $x^\ast$ and $x_\ast$ in $I$ such that
 >
 > $$
 > f(x_{*})=\inf_{x\in I}f(x)
